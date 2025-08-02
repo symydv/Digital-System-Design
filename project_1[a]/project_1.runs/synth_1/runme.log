@@ -1,0 +1,4 @@
+
+*** Running vivado
+    with args -log and_1.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source and_1.tcl
+

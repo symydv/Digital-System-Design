@@ -1,0 +1,9 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+E:/DSD_lab/RCA4bit/RCA4bit.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+E:/DSD_lab/RCA4bit/RCA4bit.srcs/sim_1/new/rca4bit_tb.v,1727584230,verilog,,,,rca4bit_tb,,,,,,,,
+E:/DSD_lab/RCA4bit/RCA4bit.srcs/sources_1/new/fulladder.v,1727584345,verilog,,E:/DSD_lab/RCA4bit/RCA4bit.srcs/sources_1/new/rca4bit.v,,fulladder,,,,,,,,
+E:/DSD_lab/RCA4bit/RCA4bit.srcs/sources_1/new/rca4bit.v,1727586665,verilog,,E:/DSD_lab/RCA4bit/RCA4bit.srcs/sources_1/new/rca8bit.v,,rca4bit,,,,,,,,
+E:/DSD_lab/RCA4bit/RCA4bit.srcs/sources_1/new/rca8bit.v,1727586836,verilog,,,,rca8bit,,,,,,,,

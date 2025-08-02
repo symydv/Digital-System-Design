@@ -1,0 +1,5 @@
+set_property IOSTANDARD LVCMOS33 [get_ports clk_in1_0]
+set_property IOSTANDARD LVCMOS33 [get_ports {Q_0[3]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {Q_0[2]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {Q_0[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {Q_0[0]}]

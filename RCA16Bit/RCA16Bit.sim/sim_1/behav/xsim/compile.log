@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/DSD_lab/RCA16Bit/RCA16Bit.srcs/sources_1/new/rca16bitReal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rca16bitReal
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/DSD_lab/RCA16Bit/RCA16Bit.srcs/sim_1/new/rca16bitReal_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rca16bitReal_tb

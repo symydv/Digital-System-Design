@@ -1,0 +1,7 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+E:/DSD_lab/rxn/rxn.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+E:/DSD_lab/rxn/rxn.srcs/sim_1/new/rxntb.v,1730357482,verilog,,,,ReactionTimer_tb,,,,,,,,
+E:/DSD_lab/rxn/rxn.srcs/sources_1/new/rxn.v,1730357495,verilog,,E:/DSD_lab/rxn/rxn.srcs/sim_1/new/rxntb.v,,ReactionTimer,,,,,,,,

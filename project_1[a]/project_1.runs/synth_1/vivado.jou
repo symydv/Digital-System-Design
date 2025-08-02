@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sun Aug 18 14:13:53 2024
+# Process ID: 1644
+# Current directory: D:/DSD_lab/and_1/project_1.runs/synth_1
+# Command line: vivado.exe -log and_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source and_1.tcl
+# Log file: D:/DSD_lab/and_1/project_1.runs/synth_1/and_1.vds
+# Journal file: D:/DSD_lab/and_1/project_1.runs/synth_1\vivado.jou
+# Running On: Mahakal, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 8, Host memory: 16874 MB
+#-----------------------------------------------------------
+source and_1.tcl -notrace

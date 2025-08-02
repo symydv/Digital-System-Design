@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/DSD_lab/project_3/project_3.srcs/sources_1/new/not_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module not_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/DSD_lab/project_3/project_3.srcs/sim_1/new/test_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module test_1

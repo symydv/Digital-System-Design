@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../4bitRCA.srcs/sources_1/new/RCA16bit.v" \
+"../../../../4bitRCA.srcs/sources_1/new/RCA4bit.v" \
+"../../../../4bitRCA.srcs/sources_1/new/RCA8bit.v" \
+"../../../../4bitRCA.srcs/sim_1/new/fulladder.v" \
+"../../../../4bitRCA.srcs/sim_1/new/RCA16bit_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
